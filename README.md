@@ -1,0 +1,43 @@
+# CompTIA A+ & Systems Administration Labs
+
+Evidence-driven IT support and systems administration study while preparing for CompTIA A+ (Core 1: 220-1201; Core 2: 220-1202). This is a learning repository, not a claim of an earned certification or production systems administration experience.
+
+## Current focus
+
+- Initial 50-question diagnostic completed on December 23, 2026; results used to plan targeted foundational remediation.
+- Linux administration is the first training module.
+- A+ is the immediate certification priority; Network+ preparation and Packet Tracer practice continue alongside it.
+- A controlled enterprise home lab is planned for Windows, Active Directory, Linux and virtualization.
+
+## Lab index
+
+| Lab | Focus | Platform | Status |
+| --- | --- | --- | --- |
+| [LAB-LNX-001 — Linux System Inventory](labs/LAB-LNX-001-Linux-System-Inventory/README.md) | OS, kernel, CPU, RAM, filesystems and storage inventory | Ubuntu | Planned; execution and validation pending |
+
+## Learning roadmap
+
+| Module | Status |
+| --- | --- |
+| Linux administration | In study |
+| Virtualization and cloud | Planned |
+| Windows administration | Planned |
+| Active Directory and enterprise support | Planned |
+| Hardware and peripherals | Planned |
+| Backup and disaster recovery | Planned |
+| Networking and wireless review | Planned |
+| Enterprise security and IT operations | Planned |
+| A+ examination preparation | Planned |
+
+## Evidence-driven lab format
+
+Each lab records objectives and environment, implementation, expected vs. observed verification, actual troubleshooting, limitations, lessons learned and sanitized artifacts. A lab is not marked complete until the learner has executed and validated it. The [lab template](templates/LAB_TEMPLATE.md) defines the evidence format.
+
+Advancement requires at least 85% on the module theory assessment, completion of practical labs, independent troubleshooting and an explanation of the underlying concepts.
+
+Only authorized personal lab environments are used. Do not publish credentials, tokens, serial numbers, personal hostnames, real corporate data, unsanitized logs or screenshots. Private assessment details stay outside this public repository.
+
+## Related work
+
+- [Network+ Engineering Labs](https://github.com/Tmalone1250/network_plus)
+- [Professional portfolio](https://trevormalone.dev)
