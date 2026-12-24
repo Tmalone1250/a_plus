@@ -5,7 +5,7 @@ Evidence-driven IT support and systems administration study while preparing for 
 ## Current focus
 
 - Initial 50-question diagnostic completed on December 23, 2026; results used to plan targeted foundational remediation.
-- Linux administration is the first training module; LAB-LNX-001 inventory completed.
+- Linux administration is the first training module; LAB-LNX-001 inventory and LAB-LNX-002 filesystem navigation completed; evidence-preservation follow-up remains.
 - A+ is the immediate certification priority; Network+ preparation and Packet Tracer practice continue alongside it.
 - A controlled enterprise home lab is planned for Windows, Active Directory, Linux and virtualization.
 
@@ -14,6 +14,8 @@ Evidence-driven IT support and systems administration study while preparing for 
 | Lab | Focus | Platform | Status |
 | --- | --- | --- | --- |
 | [LAB-LNX-001 — Linux System Inventory](labs/LAB-LNX-001-Linux-System-Inventory/README.md) | OS, kernel, CPU, RAM, filesystems and storage inventory | Ubuntu | Completed; read-only inventory and retention validation |
+
+| [LAB-LNX-002 — Linux Filesystem Navigation and File Management](labs/LAB-LNX-002-Linux-Filesystem-Navigation-and-File-Management/README.md) | Navigation, file operations, simulated log investigation and reporting | Ubuntu | Completed; practical assessment passed, preservation follow-up noted |
 
 ## Learning roadmap
 
