@@ -7,7 +7,8 @@ Evidence-driven IT support and systems administration study while preparing for 
 - Initial 50-question diagnostic completed on December 23, 2026; results used to plan targeted foundational remediation.
 - Linux administration is the first training module; LAB-LNX-001 inventory and LAB-LNX-002 filesystem navigation completed; evidence-preservation follow-up remains. LAB-LNX-003 users, groups and permissions is in progress, with four of seven sections completed. Next: default permissions and umask.
 - A+ is the immediate certification priority; Network+ preparation and Packet Tracer practice continue alongside it.
-- A controlled enterprise home lab is planned for Windows, Active Directory, Linux and virtualization.
+- A Windows 11 VM is now operational following VMware host kernel-module remediation, UEFI boot troubleshooting and guest validation (LAB-VIRT-001). Final update/ISO-free-boot checks and independent review remain pending.
+- Windows administration and targeted hardware review are the next focus; the broader Active Directory enterprise lab remains planned.
 
 ## Lab index
 
@@ -19,13 +20,15 @@ Evidence-driven IT support and systems administration study while preparing for 
 
 | [LAB-LNX-003 — Linux Users, Groups and Permissions](labs/LAB-LNX-003-Linux-Users-Groups-and-Permissions/README.md) | Account identity, permission bits, ownership and privilege boundaries | Ubuntu | In progress; four of seven sections complete; umask next |
 
+| [LAB-VIRT-001 — Windows 11 Virtualization and Hypervisor Troubleshooting](labs/LAB-VIRT-001-Windows-11-Virtualization-and-Hypervisor-Troubleshooting/README.md) | VMware kernel-module signing, Secure Boot, guest installation, storage, networking and resource validation | Ubuntu / VMware / Windows 11 | Functionally validated; final checks pending |
+
 ## Learning roadmap
 
 | Module | Status |
 | --- | --- |
 | Linux administration | In study |
-| Virtualization and cloud | Planned |
-| Windows administration | Planned |
+| Virtualization and cloud | In study; Windows VM functionally validated |
+| Windows administration | In study; guest environment operational |
 | Active Directory and enterprise support | Planned |
 | Hardware and peripherals | Planned |
 | Backup and disaster recovery | Planned |
